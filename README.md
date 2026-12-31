@@ -33,14 +33,14 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="./skills.svg" alt="Skills: Java, JavaScript, C#, C++, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, JWT, ASP.NET Core, Spring AI, RAG, Pinecone, LLM Integration, Gemini, OpenAI, React, Tailwind CSS, Bootstrap, HTML5, CSS3, MySQL, PostgreSQL, MongoDB, Redis, AWS, Docker, Firebase, Git, GitHub, Postman, Maven" width="100%" />
+  <img src="./skills.svg" alt="Skills: Java, JavaScript, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, JWT, Spring AI, RAG, Pinecone, LLM Integration, Gemini, OpenAI, React, Tailwind CSS, Bootstrap, HTML5, CSS3, MySQL, PostgreSQL, MongoDB, Redis, AWS, Docker, Firebase, Git, GitHub, Postman, Maven" width="100%" />
 </p>
 
 <details>
 <summary>View as text</summary>
 
-- **Languages:** Java, JavaScript, C#, C++
-- **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, JWT, ASP.NET Core
+- **Languages:** Java, JavaScript
+- **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, JWT
 - **AI:** Spring AI, RAG, Pinecone, LLM Integration, Gemini, OpenAI
 - **Frontend:** React, Tailwind CSS, Bootstrap, HTML5, CSS3
 - **Data:** MySQL, PostgreSQL, MongoDB, Redis
@@ -51,6 +51,14 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 ---
 
 ## 🚀 Featured Projects
+
+### 🏢 SocietySaathi: Housing Society Rule Checker
+
+**Java | Spring Boot | Spring AI | Gemini | Pinecone | React.js | Tailwind CSS**
+
+- Built a RAG application that answers residents' questions from society rule documents.
+- Designed a structured prompt that returns a verdict, conditions, fines and next steps.
+- Built a React interface with a guided rule check, searchable rule book and saved reports.
 
 ### 🤖 AI-Powered Multi-Tool Assistant
 
@@ -97,8 +105,6 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 - Microservices Architecture
 - Low-Level Design (LLD) & High-Level Design (HLD)
 - System Design & Design Patterns
-- Retrieval-Augmented Generation (RAG)
-- Vector Databases & Embeddings
 - Kubernetes & Cloud Deployment
 
 ---
