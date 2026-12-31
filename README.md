@@ -1,6 +1,10 @@
 # Hi 👋, I'm Gajanan Narwade
 
-### ☕ Java Backend Developer | Spring Boot | Microservices | Spring AI | React.js
+<p align="center">
+  <img src="https://github.com/gajanan43.png" alt="Gajanan Narwade" width="160" height="160" />
+</p>
+
+<h3 align="center">☕ Java Backend Developer | Spring Boot | Microservices | Spring AI | React.js</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=gajanan43&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
@@ -20,7 +24,7 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 - ⚡ Experienced in developing REST APIs, JWT Authentication, and database integration
 - ☁️ Working with AWS, Firebase, Docker, and Redis
 - 💡 Interested in solving real-world problems through clean and efficient code
-- 📫 Connect with me on **[LinkedIn](https://linkedin.com/in/gajanan43)**
+- 📫 Connect with me on [LinkedIn](https://linkedin.com/in/gajanan43)
 
 ---
 
@@ -77,6 +81,7 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 ## 🚀 Featured Projects
 
 ### 🤖 AI-Powered Multi-Tool Assistant
+
 **Java | Spring Boot | Spring AI | LLM | REST APIs**
 
 - Developed an AI-powered assistant using Spring AI and LLM integration.
@@ -87,6 +92,7 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 🔗 [View Project](https://github.com/gajanan43/AI-Powered-Multi-Tool-Assistant)
 
 ### 📧 AI Email Writer
+
 **Java | Spring Boot | WebClient | Gemini API**
 
 - Developed an AI-powered email generation application.
@@ -96,6 +102,7 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 🔗 [View Project](https://github.com/gajanan43/EmailWriterProject)
 
 ### 🌐 Full Stack Web Applications
+
 **Java | Spring Boot | React.js | MySQL | Firebase**
 
 - Developed full-stack web applications with frontend and backend integration.
@@ -126,11 +133,11 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 
 ## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://linkedin.com/in/gajanan43" target="_blank">
+<p align="center">
+  <a href="https://linkedin.com/in/gajanan43">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/gajanan43" target="_blank">
+  <a href="https://github.com/gajanan43">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:YOUR_EMAIL@gmail.com">
