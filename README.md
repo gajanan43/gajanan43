@@ -60,6 +60,8 @@ I'm a **Java Backend Developer** passionate about building scalable, secure, and
 - Designed a structured prompt that returns a verdict, conditions, fines and next steps.
 - Built a React interface with a guided rule check, searchable rule book and saved reports.
 
+🔗 [View Project](https://github.com/gajanan43/RAG-SocietySaathi)
+
 ### 🤖 AI-Powered Multi-Tool Assistant
 
 **Java | Spring Boot | Spring AI | LLM | REST APIs**
