@@ -1,7 +1,7 @@
 # Hi 👋, I'm Gajanan Narwade
 
 <p align="center">
-  <img src="https://github.com/gajanan43.png" alt="Gajanan Narwade" width="160" height="160" />
+  <img src="https://wsrv.nl/?url=github.com/gajanan43.png&w=320&h=320&fit=cover&mask=circle" alt="Gajanan Narwade" width="160" height="160" />
 </p>
 
 <p align="center">
